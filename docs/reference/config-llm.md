@@ -31,7 +31,7 @@ $config = (new ConfigLlm())
     ->setMinConfidence(0.80)
     ->setMinMargin(0.20);
 
-// Disable active learning (LLM decides but classifier is not updated)
+// Disable active learning (the LLM is asked, but the classifier is not updated and `choice` stays the statistical one)
 $config = (new ConfigLlm())
     ->setAutoLearn(false);
 ```

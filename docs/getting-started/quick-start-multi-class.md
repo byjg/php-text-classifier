@@ -39,10 +39,10 @@ $nb->train('The new tax policy will affect small businesses', 'politics');
 $result = $nb->classify('programming language learning algorithms');
 
 echo $result->choice;  // 'tech'
-echo $result->score;   // e.g. 0.94
+echo $result->score;   // e.g. 0.96
 
 // All scores, sorted descending
-// $result->scores => ['tech' => 0.94, 'animals' => 0.53, 'politics' => 0.48]
+// $result->scores => ['tech' => 0.96, 'animals' => 0.04, 'politics' => 0.04]
 ```
 
 `classify()` returns `null` when no categories have been trained yet.

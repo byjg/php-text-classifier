@@ -45,7 +45,7 @@ $nb->train("Scientific problems and the need to understand the human brain throu
 ## Classifying
 
 ```php
-$result = $nb->classify('ciencia filosófica primitiva');
+$result = $nb->classify('problemas del imperio');
 echo $result->choice; // 'es'
 
 $result = $nb->classify('scientific problems researchers');

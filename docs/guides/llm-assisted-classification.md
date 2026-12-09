@@ -155,7 +155,7 @@ Both classifiers return a `ClassificationResult` with the same fields:
 | Field | Type | Description |
 |---|---|---|
 | `choice` | `string` | Final winning category |
-| `score` | `float` | Final score of the winning category |
+| `score` | `float` | Final score: the spam probability for `BinaryClassifier` (even when `choice` is `'ham'`), the winning category's score for `NaiveBayes` |
 | `scores` | `array<string, float>` | All final scores, sorted descending |
 | `statScores` | `array<string, float>` | Raw statistical scores before LLM escalation |
 | `llmDecision` | `string\|null` | What the LLM chose, or `null` if not consulted |
