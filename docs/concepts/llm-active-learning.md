@@ -74,12 +74,12 @@ Default: `minConfidence = 0.65`, `minMargin = 0.15`.
    classifier.classify(text)  ← return updated score
 ```
 
-With `autoLearn = false`, the LLM decides but no training happens. `score` in the `ClassificationResult` reflects the original uncertain statistical score; `llmDecision` still records what the LLM chose.
+With `autoLearn = false`, the LLM is asked but no training happens. `choice` and `score` in the `ClassificationResult` stay the original statistical ones; only `llmDecision` records what the LLM chose.
 
 ## Cost considerations
 
 Every LLM call costs tokens. To minimise cost:
 
-- Widen the certain zone (lower `lowerBound`, raise `upperBound` for binary; raise `minConfidence` and `minMargin` for multi-class) — fewer escalations, lower LLM cost, but the statistical model improves more slowly.
+- Narrow the uncertain zone (raise `lowerBound`, lower `upperBound` for binary; lower `minConfidence` and `minMargin` for multi-class) — fewer escalations, lower LLM cost, but the statistical model improves more slowly.
 - Use a cheap model (e.g. `gpt-4o-mini`) for simple spam/ham or single-word category decisions.
 - Persist the training data (`Memory::save()`, or use `Rdbms` backed by a real database) so learning survives restarts.

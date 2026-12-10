@@ -49,7 +49,7 @@ The training data lives where you want it: memory, SQLite, MySQL, PostgreSQL or 
 composer require byjg/text-classifier
 ```
 
-Requires PHP `>=8.3`. The GDBM storage backend additionally requires `ext-dba`.
+Requires PHP 8.3 to 8.6 (`>=8.3 <8.7`). The GDBM storage backend additionally requires `ext-dba`.
 
 ## Quick Example
 
@@ -93,8 +93,8 @@ $nb->train('The cat sat on the mat', 'animals');
 
 $result = $nb->classify('programming language');
 // $result->choice          === 'tech'
-// $result->score           === 0.93
-// $result->scores          === ['tech' => 0.93, 'animals' => 0.07]
+// $result->score           ≈ 0.90
+// $result->scores          ≈ ['tech' => 0.90, 'animals' => 0.10]
 ```
 
 ## Documentation

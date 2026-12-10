@@ -43,7 +43,7 @@ Creates a new gdbm file at the specified path using `dba_open($path, 'c', 'gdbm'
 | `tc*dbversion` | `3` |
 | `tc*texts` | `0 0` (ham count, spam count) |
 
-**Call this once on a new, empty path.** Calling it on an existing file will fail because the file already exists and is not empty.
+**Call this once on a new, empty path.** On an existing file it does not reset the data: `dba_insert()` leaves keys that already exist unchanged.
 
 ## File path
 
