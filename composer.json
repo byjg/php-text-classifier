@@ -11,7 +11,7 @@
     "byjg/micro-orm": "^7.0",
     "byjg/migration": "^7.0",
     "byjg/llm-api-objects": "^7.0",
-    "openai-php/client": "^0.19",
+    "openai-php/client": "^0.22",
     "php": ">=8.3 <8.7",
     "symfony/http-client": "^7.4|^8.0",
     "nyholm/psr7": "^1.8"
