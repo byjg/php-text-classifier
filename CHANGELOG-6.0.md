@@ -126,4 +126,4 @@ New public method returning the list of categories currently present in storage.
 | Package | Version |
 |---|---|
 | `byjg/llm-api-objects` | `^6.0` |
-| `openai-php/client` | `^0.19` |
+| `openai-php/client` | `^0.22` |
